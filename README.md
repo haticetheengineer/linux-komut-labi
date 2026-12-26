@@ -2,7 +2,8 @@
 
 Linux komutlarını tarayıcıda, uygulayarak öğreten Türkçe ders sitesi. Solda konu anlatımı ve görevler, sağda komutların yazıldığı simüle bir terminal bulunur. Görevler otomatik kontrol edilir.
 
-**Canlı sayfa:** https://haticetheengineer.github.io/linux-lab/
+**Canlı sayfa:** 
+https://haticetheengineer.github.io/linux-komut-labi/
 
 ## Özellikler
 
